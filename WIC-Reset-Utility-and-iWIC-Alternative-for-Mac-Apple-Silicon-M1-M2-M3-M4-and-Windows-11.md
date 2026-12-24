@@ -28,4 +28,4 @@ If your Epson EcoTank, Expression (`XP`), or WorkForce (`WF`) printer stopped wi
 2. **Download [InkDiag Studio v3.4.5 for macOS](https://inkdiag.com/en/macos-epson-ink-pad-reset)** (or run `brew tap Seishin2025/inkdiag https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows && brew install --cask inkdiag-studio`). Because it is notarized by Apple, macOS opens it cleanly without disabling Gatekeeper.
 3. **Click `Check Printer` (`$0` Free):** Verify that your Main Pad or Borderless Platen counter is actually at `100%` before spending a cent. After cleaning or replacing the rear physical sponge pad, paste your emailed key (`Copy–Paste`) to reset the counter to `0%`.
 
-👉 **[Download InkDiag Studio v3.4.5 Free (macOS & Windows 10/11)](https://inkdiag.com/en/downloads)** • **[Back to Wiki Home](./Home)**
+👉 **[Download InkDiag Studio v3.4.5 Free (macOS & Windows 10/11)](https://inkdiag.com/en/downloads)** • **[Microsoft Store](https://apps.microsoft.com/detail/9NQSJWRV9NCW)** • **[Uptodown macOS Mirror](https://inkdiag-studio.en.uptodown.com/mac)** • **[SaaSHub Comparison](https://www.saashub.com/inkdiag-studio)** • **[Back to Wiki Home](./Home)**
