@@ -11,7 +11,7 @@ Most modern Epson EcoTank printers (`ET-2800`, `ET-2810`, `ET-2820`, `ET-2850`, 
 ## 3-Step Home Check Before You Buy Anything
 
 1. Connect your Epson printer directly to your Mac or Windows PC with a **USB cable** (and pause Wi-Fi printing temporarily).
-2. Download **[InkDiag Studio v3.4.5](https://inkdiag.com/en/)** (free USB counter check; **Apple Notarized macOS** & **Microsoft Trusted Signing Windows 10/11**, or **[Microsoft Store](https://apps.microsoft.com/detail/9NQSJWRV9NCW)**).
+2. Download **[InkDiag Studio v3.4.5](https://inkdiag.com/en/)** (free USB counter check; **Apple Notarized macOS** / **[Uptodown Mac](https://inkdiag-studio.en.uptodown.com/mac)** & **Microsoft Trusted Signing Windows 10/11**, **[Microsoft Store](https://apps.microsoft.com/detail/9NQSJWRV9NCW)**, or **[SaaSHub Verified Listing](https://www.saashub.com/inkdiag-studio)**).
 3. Click **Check Printer** to confirm for free:
    - Your real **Main / Platen / Borderless Ink Pad %** counter;
    - Whether your model is software-resettable via USB (like `ET-2800`, `ET-2810`, `ET-2820`, `ET-2850`, `L3250`, `XP-303`) — or uses a **physical chipped Maintenance Box (`C9344` / `T04D1`)** where buying a reset key would waste your money (`ET-3850`, `ET-4850`, `L3550`, `L8050`).
