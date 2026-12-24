@@ -8,8 +8,9 @@ Welcome to the official open technical wiki for **[InkDiag Studio v3.4.5](https:
 
 1. 🍎 **[Safe WIC Reset Utility & iWIC Alternative for Mac (Apple Silicon M1–M4) & Windows 11](./WIC-Reset-Utility-and-iWIC-Alternative-for-Mac-Apple-Silicon-M1-M2-M3-M4-and-Windows-11)**
 2. 🚨 **[How to Fix Epson Error E-11 & 2 Alternating Red Lights on ET-2800, ET-2850, ET-2720 & L3250](./Epson-ET-2800-ET-2850-L3250-Error-E-11-and-Two-Red-Lights-Blinking-Home-USB-Fix)**
-3. 🔍 **[Full 713-Model Compatibility Search (`inkdiag.com`)](https://inkdiag.com/en/supported-models)**
-4. ⚡ **[All 20 Epson Error Codes & Blinking LED Patterns (`034004`, `000041`, `0x97`, `E-01`, `W-01`)](https://inkdiag.com/en/errors)**
+3. 🔌 **[Why Your Wi-Fi Epson Printer Needs a USB Cable to Fix Error E-11 ("Ink Pad Needs Service")](./Why-Epson-Wi-Fi-Printers-Need-a-USB-Cable-for-Ink-Pad-Reset-and-E-11-Fix)**
+4. 🔍 **[Full 713-Model Compatibility Search (`inkdiag.com`)](https://inkdiag.com/en/supported-models)**
+5. ⚡ **[All 20 Epson Error Codes & Blinking LED Patterns (`034004`, `000041`, `0x97`, `E-01`, `W-01`)](https://inkdiag.com/en/errors)**
 
 ---
 
@@ -32,6 +33,9 @@ Before spending money on **any** reset key online, check which physical waste-in
   `SHA-256: 09dd4f4df85dde31dc80946dc485cb4657bab0b76781e2c28d248d7eb3dec7c9`
 - 🍎 **macOS 12–15 Universal2 `.zip` (`Apple Silicon M1–M4` & Intel — Apple Notarized):** [inkdiag.com/download/macos](https://inkdiag.com/download/macos?lang=en)  
   `SHA-256: f1efd68ed42b6a88fd1a690dedd4ffd9f1d76a4109c8ae0e59167b97ee876992`
+- ✅ **Uptodown Official macOS Mirror (17 Languages, Security Verified):** [inkdiag-studio.en.uptodown.com/mac](https://inkdiag-studio.en.uptodown.com/mac)
+- ⭐ **SaaSHub Verified WIC Reset & Epson Utility Alternative Profile:** [saashub.com/inkdiag-studio](https://www.saashub.com/inkdiag-studio)
+- 🤖 **LLM / AI Technical Reference:** [inkdiag.com/llms.txt](https://inkdiag.com/llms.txt) • [inkdiag.com/llms-full.txt](https://inkdiag.com/llms-full.txt)
 - 🍺 **macOS Homebrew Cask:**
   ```bash
   brew tap Seishin2025/inkdiag https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows
