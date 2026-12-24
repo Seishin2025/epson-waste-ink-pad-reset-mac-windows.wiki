@@ -29,7 +29,8 @@ Wi-Fi and Apple AirPrint block low-level waste-ink counter packets. Plug a stand
 ### Step 2 — Run the Free `$0` USB Counter Check First
 Never buy a reset key blindly! Download and open **[InkDiag Studio v3.4.5](https://inkdiag.com/en/downloads)**:
 - 🪟 **Windows 10 / 11:** [Official Microsoft Store (`9NQSJWRV9NCW`)](https://apps.microsoft.com/detail/9NQSJWRV9NCW) or [Direct Signed `.exe`](https://inkdiag.com/download/windows?lang=en)
-- 🍎 **Mac (`Apple Silicon M1–M4` & Intel):** [Apple-Notarized macOS `.zip`](https://inkdiag.com/download/macos?lang=en)
+- 🍎 **Mac (`Apple Silicon M1–M4` & Intel):** [Apple-Notarized macOS `.zip`](https://inkdiag.com/download/macos?lang=en) or [Uptodown Official Mac Mirror](https://inkdiag-studio.en.uptodown.com/mac)
+- ⭐ **Verified Product Listing:** [InkDiag Studio on SaaSHub](https://www.saashub.com/inkdiag-studio)
 
 Click **Check Printer**. Within 3 seconds, InkDiag Studio reads your printer's real **Main Pad `%`** and **Borderless Platen `%`** completely free (`$0`):
 - If your counter is below `100%` and the lights are flashing due to a paper sensor or encoder strip (`Error 034004`), InkDiag shows you the real hardware error code for `$0` so you don't waste money on a key!
